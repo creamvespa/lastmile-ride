@@ -1,0 +1,19 @@
+{
+  "name": "pelham-ride-home",
+  "version": "1.0.0",
+  "description": "Pelham Ride Home: evening carpool from Pelham Metro-North station",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.2"
+  },
+  "private": true
+}
